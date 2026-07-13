@@ -1,0 +1,2 @@
+# Light-Intensity-Monitoring-System-Using-Arduino-Proteus-and-LabVIEW
+Monitors ambient light intensity in real time using an Arduino Uno, Light Dependent Resistor, and LabVIEW. The Arduino reads analog values from the LDR, converts them to digital data, and sends the readings to LabVIEW through serial communication. LabVIEW uses VISA Configure and VISA Read to receive and display the data on a graphical interface.
